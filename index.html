@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shimane Explorer</title>
+    <meta name="description" content="Discover Shimane, Japan – travel, culture, nature, and more!" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Parallax Background -->
+    <div class="parallax-bg"></div>
+    
+    <!-- Flying Bird Animation -->
+    <div class="bird-container">
+        <svg class="flying-bird" viewBox="0 0 100 50" xmlns="http://www.w3.org/2000/svg">
+            <path class="bird-wing" d="M20,25 Q30,15 40,25 Q30,35 20,25" fill="#ffffff" opacity="0.8"/>
+            <path class="bird-wing" d="M40,25 Q50,15 60,25 Q50,35 40,25" fill="#ffffff" opacity="0.8"/>
+            <circle class="bird-body" cx="30" cy="25" r="3" fill="#ffffff"/>
+        </svg>
+    </div>
+    <header>
+      <h1 data-en="Shimane Explorer" data-jp="島根エクスプローラー">島根エクスプローラー</h1>
+      <div class="header-content">
+        <nav>
+          <ul>
+            <li><a href="#home" data-en="Home" data-jp="ホーム">ホーム</a></li>
+            <li><a href="#destinations" data-en="Destinations" data-jp="観光地">観光地</a></li>
+            <li><a href="#things" data-en="Things to Do" data-jp="アクティビティ">アクティビティ</a></li>
+            <li><a href="#events" data-en="Events & Festivals" data-jp="イベント・祭り">イベント・祭り</a></li>
+            <li><a href="#food" data-en="Local Food" data-jp="郷土料理">郷土料理</a></li>
+            <li><a href="#plan" data-en="Plan Your Trip" data-jp="旅行計画">旅行計画</a></li>
+            <li><a href="#contact" data-en="Contact" data-jp="お問い合わせ">お問い合わせ</a></li>
+          </ul>
+        </nav>
+        <button id="languageToggle" class="language-btn" data-en="🌐 日本語" data-jp="🌐 English / 英語">🌐 English / 英語</button>
+        <button id="themeToggle" onclick="toggleTheme()" class="theme-toggle" title="Toggle Dark/Light Mode">🌗</button>
+      </div>
+    </header>
+
+
+
+  <main>
+      <section id="home">
+        <h2 data-en="Welcome to Shimane Explorer" data-jp="島根エクスプローラーへようこそ">島根エクスプローラーへようこそ</h2>
+        <p data-en="Discover the beauty, culture, and adventure of Shimane Prefecture, Japan." data-jp="島根県の美しさ、文化、そして冒険を発見してください。">島根県の美しさ、文化、そして冒険を発見してください。</p>
+        <div class="gallery">
+          <div class="photo-item">
+            <img src="matsue castel.png" alt="Matsue Castle - Historic castle overlooking Lake Shinji" onclick="openFullscreen(this)" />
+            <h3 class="photo-name" data-en="Matsue Castle" data-jp="松江城">松江城</h3>
+            <button class="map-btn" onclick="openMap(35.4744, 133.0507, 'Matsue Castle')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="photo-item">
+            <img src="izumu taisha shirin.jpg" alt="Izumo Taisha - Ancient Shinto shrine" onclick="openFullscreen(this)" />
+            <h3 class="photo-name" data-en="Izumo Taisha Shrine" data-jp="出雲大社">出雲大社</h3>
+            <button class="map-btn" onclick="openMap(35.4018, 132.6856, 'Izumo Taisha Shrine')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="photo-item">
+            <img src="oki island.jpg" alt="Oki Islands - UNESCO Global Geopark" onclick="openFullscreen(this)" />
+            <h3 class="photo-name" data-en="Oki Islands" data-jp="隠岐諸島">隠岐諸島</h3>
+            <button class="map-btn" onclick="openMap(36.2048, 133.3244, 'Oki Islands')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="photo-item">
+            <img src="Iwami Ginzan Silver Mine.jpg" alt="Iwami Ginzan - Historic silver mine" onclick="openFullscreen(this)" />
+            <h3 class="photo-name" data-en="Iwami Ginzan Silver Mine" data-jp="石見銀山">石見銀山</h3>
+            <button class="map-btn" onclick="openMap(35.1089, 132.4378, 'Iwami Ginzan Silver Mine')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+        </div>
+      </section>
+      <section id="destinations">
+        <h2 data-en="Top Destinations" data-jp="人気観光地">人気観光地</h2>
+        <p data-en="Explore Shimane's most iconic locations and hidden gems." data-jp="島根の象徴的な場所と隠れた名所を探索してください。">島根の象徴的な場所と隠れた名所を探索してください。</p>
+        <div class="gallery">
+          <div class="photo-item">
+            <img src="matsue castel.png" alt="Matsue Castle - Historic castle overlooking Lake Shinji">
+            <h3 class="photo-name" data-en="Matsue Castle" data-jp="松江城">松江城</h3>
+            <button class="map-btn" onclick="openMap(35.4744, 133.0507, 'Matsue Castle')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="photo-item">
+            <img src="izumu taisha shirin.jpg" alt="Izumo Taisha - Ancient Shinto shrine">
+            <h3 class="photo-name" data-en="Izumo Taisha Shrine" data-jp="出雲大社">出雲大社</h3>
+            <button class="map-btn" onclick="openMap(35.4018, 132.6856, 'Izumo Taisha Shrine')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="photo-item">
+            <img src="oki island.jpg" alt="Oki Islands - UNESCO Global Geopark">
+            <h3 class="photo-name" data-en="Oki Islands" data-jp="隠岐諸島">隠岐諸島</h3>
+            <button class="map-btn" onclick="openMap(36.2048, 133.3244, 'Oki Islands')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="photo-item">
+            <img src="Iwami Ginzan Silver Mine.jpg" alt="Iwami Ginzan - Historic silver mine">
+            <h3 class="photo-name" data-en="Iwami Ginzan Silver Mine" data-jp="石見銀山">石見銀山</h3>
+            <button class="map-btn" onclick="openMap(35.1089, 132.4378, 'Iwami Ginzan Silver Mine')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+        </div>
+        
+        <div class="photo-upload-section">
+          <h3 data-en="Share Your Shimane Photos" data-jp="島根の写真をシェア">島根の写真をシェア</h3>
+          <p data-en="Add your own beautiful photos of Shimane to inspire other travelers!" data-jp="他の旅行者にインスピレーションを与える美しい島根の写真を追加してください！">他の旅行者にインスピレーションを与える美しい島根の写真を追加してください！</p>
+          <div class="upload-container">
+            <div class="upload-box" id="uploadBox">
+              <div class="upload-icon">📸</div>
+              <p data-en="Click here or drag & drop your photos" data-jp="ここをクリックするか写真をドラッグ&ドロップ">ここをクリックするか写真をドラッグ&ドロップ</p>
+              <input type="file" id="photoInput" accept="image/*" multiple style="display: none;">
+              <button class="upload-btn" onclick="document.getElementById('photoInput').click()" data-en="Choose Photos" data-jp="写真を選択">写真を選択</button>
+            </div>
+            <div class="user-photos" id="userPhotos">
+              <!-- User uploaded photos will appear here -->
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="things-to-do">
+        <h2 data-en="Things to Do" data-jp="アクティビティ">アクティビティ</h2>
+        <p data-en="From cultural experiences to outdoor adventures, Shimane offers something for everyone." data-jp="文化体験からアウトドアアドベンチャーまで、島根は誰にでも何かを提供します。">文化体験からアウトドアアドベンチャーまで、島根は誰にでも何かを提供します。</p>
+        <div class="gallery">
+          <div class="photo-item">
+            <img src="matsue castel.png" alt="Visit historic Matsue Castle">
+            <h3 class="photo-name" data-en="Castle Visit" data-jp="城見学">城見学</h3>
+            <button class="map-btn" onclick="openMap(35.4744, 133.0507, 'Matsue Castle')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="photo-item">
+            <img src="izumu taisha shirin.jpg" alt="Experience spiritual Izumo Taisha">
+            <h3 class="photo-name" data-en="Shrine Experience" data-jp="神社体験">神社体験</h3>
+            <button class="map-btn" onclick="openMap(35.4018, 132.6856, 'Izumo Taisha Shrine')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="photo-item">
+            <img src="oki island.jpg" alt="Island hopping in Oki Islands">
+            <h3 class="photo-name" data-en="Island Hopping" data-jp="島巡り">島巡り</h3>
+            <button class="map-btn" onclick="openMap(36.2048, 133.3244, 'Oki Islands')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="photo-item">
+            <img src="Iwami Ginzan Silver Mine.jpg" alt="Explore ancient silver mines">
+            <h3 class="photo-name" data-en="Mine Exploration" data-jp="鉱山探索">鉱山探索</h3>
+            <button class="map-btn" onclick="openMap(35.1089, 132.4378, 'Iwami Ginzan Silver Mine')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+        </div>
+        
+        <div class="activities-grid">
+          <div class="activity-card">
+            <img src="hiking.jpg" alt="Hiking" onclick="openFullscreen(this)">
+            <h4 data-en="Mountain Hiking" data-jp="山登り">山登り</h4>
+            <p data-en="Explore scenic mountain trails with breathtaking views" data-jp="息をのむような景色の山道を探索">息をのむような景色の山道を探索</p>
+            <button class="map-btn" onclick="openMap(35.3606, 133.1853, 'Mount Sanbe')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="activity-card">
+            <img src="shinji lake02.jpg" alt="Boat Tours" onclick="openFullscreen(this)">
+            <h4 data-en="Lake Boat Tours" data-jp="湖のボートツアー">湖のボートツアー</h4>
+            <p data-en="Enjoy peaceful boat rides on beautiful Lake Shinji" data-jp="美しい宍道湖での穏やかなボート乗り">美しい宍道湖での穏やかなボート乗り</p>
+            <button class="map-btn" onclick="openMap(35.4675, 133.0629, 'Lake Shinji Boat Tours')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="activity-card">
+            <img src="Temple & Shrine .jpg" alt="Temple Visits" onclick="openFullscreen(this)">
+            <h4 data-en="Temple & Shrine Visits" data-jp="寺社巡り">寺社巡り</h4>
+            <p data-en="Discover spiritual heritage at ancient temples and shrines" data-jp="古い寺社で精神的な遺産を発見">古い寺社で精神的な遺産を発見</p>
+            <button class="map-btn" onclick="openMap(35.4018, 132.6856, 'Izumo Taisha Shrine')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="activity-card">
+            <img src="Hot Springs.jpg" alt="Hot Springs" onclick="openFullscreen(this)">
+            <h4 data-en="Hot Springs (Onsen)" data-jp="温泉">温泉</h4>
+            <p data-en="Relax in natural hot springs with therapeutic benefits" data-jp="治療効果のある天然温泉でリラックス">治療効果のある天然温泉でリラックス</p>
+            <button class="map-btn" onclick="openMap(35.4297, 133.3203, 'Tamatsukuri Onsen')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="activity-card">
+            <img src="culture.jpg" alt="Cultural Experiences" onclick="openFullscreen(this)">
+            <h4 data-en="Cultural Workshops" data-jp="文化体験">文化体験</h4>
+            <p data-en="Learn traditional crafts and participate in cultural activities" data-jp="伝統工芸を学び、文化活動に参加">伝統工芸を学び、文化活動に参加</p>
+            <button class="map-btn" onclick="openMap(35.1089, 132.4378, 'Iwami Ginzan Cultural Center')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="activity-card">
+            <img src="cylcle.jpg" alt="Cycling" onclick="openFullscreen(this)">
+            <h4 data-en="Cycling Tours" data-jp="サイクリング">サイクリング</h4>
+            <p data-en="Cycle through picturesque countryside and coastal areas" data-jp="美しい田園地帯と海岸地域をサイクリング">美しい田園地帯と海岸地域をサイクリング</p>
+            <button class="map-btn" onclick="openMap(35.4675, 133.0629, 'Lake Shinji Cycling Route')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+        </div>
+      </section>
+      <section id="events">
+        <h2 data-en="Events & Festivals" data-jp="イベント・祭り">イベント・祭り</h2>
+        <div class="events-container">
+          <div class="event-card">
+            <img src="Cherry Blossom Festival.jpg" alt="Cherry Blossom Festival at Matsue Castle" onclick="openFullscreen(this)">
+            <h3 data-en="Cherry Blossom Festival (Sakura Matsuri)" data-jp="桜祭り（さくらまつり）">桜祭り（さくらまつり）</h3>
+             <p data-en="Experience the breathtaking beauty of cherry blossoms at Matsue Castle Park. Best viewing: Early April" data-jp="松江城公園で桜の息をのむような美しさを体験してください。見頃：4月上旬">松江城公園で桜の息をのむような美しさを体験してください。見頃：4月上旬</p>
+            <button class="map-btn" onclick="openMap(35.4744, 133.0507, 'Cherry Blossom Festival Shimane')" data-en="📍 Find Locations" data-jp="📍 場所を探す">📍 場所を探す</button>
+          </div>
+          <div class="event-card">
+            <img src="shinji fireworks festival.jpg" alt="Summer Fireworks Festival" onclick="openFullscreen(this)">
+            <h3 data-en="Summer Fireworks Festival" data-jp="夏の花火大会">夏の花火大会</h3>
+             <p data-en="Spectacular fireworks displays over Lake Shinji and coastal areas. Multiple locations throughout summer." data-jp="宍道湖と沿岸地域での壮大な花火大会。夏の間、複数の場所で開催。">宍道湖と沿岸地域での壮大な花火大会。夏の間、複数の場所で開催。</p>
+            <button class="map-btn" onclick="openMap(35.4675, 133.0629, 'Lake Shinji')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="event-card">
+            <img src="Izumo Taisha Grand Festival.jpg" alt="Izumo Taisha Grand Festival" onclick="openFullscreen(this)">
+            <h3 data-en="Izumo Taisha Grand Festival" data-jp="出雲大社大祭">出雲大社大祭</h3>
+             <p data-en="Ancient Shinto ceremonies and traditional performances at Japan's most sacred shrine. October annually." data-jp="日本で最も神聖な神社での古代神道儀式と伝統的な演技。毎年10月開催。">日本で最も神聖な神社での古代神道儀式と伝統的な演技。毎年10月開催。</p>
+            <button class="map-btn" onclick="openMap(35.4018, 132.6856, 'Izumo Taisha Shrine')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+          <div class="event-card">
+            <img src="Iwami Ginzan Heritage Festival.jpg" alt="Iwami Ginzan Heritage Festival" onclick="openFullscreen(this)">
+            <h3 data-en="Iwami Ginzan Heritage Festival" data-jp="石見銀山遺産祭り">石見銀山遺産祭り</h3>
+             <p data-en="Celebrate the UNESCO World Heritage site with historical reenactments and cultural exhibitions." data-jp="歴史的再現と文化展示でユネスコ世界遺産を祝います。">歴史的再現と文化展示でユネスコ世界遺産を祝います。</p>
+            <button class="map-btn" onclick="openMap(35.1089, 132.4378, 'Iwami Ginzan Silver Mine')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+          </div>
+        </div>
+      </section>
+      <section id="food">
+        <h2 data-en="Local Food" data-jp="郷土料理">郷土料理</h2>
+        <p data-en="Try Shimane's unique cuisine, from fresh seafood to traditional sweets." data-jp="新鮮な海の幸から伝統的なお菓子まで、島根の独特な料理をお試しください。">新鮮な海の幸から伝統的なお菓子まで、島根の独特な料理をお試しください。</p>
+        <div class="food-gallery">
+          <div class="food-item">
+            <img src="soup.png" alt="Shijimi Clam Soup" onclick="openFullscreen(this)">
+            <h3 data-en="Shijimi Clam Soup" data-jp="しじみ汁">しじみ汁</h3>
+            <p data-en="Lake Shinji's famous freshwater clams in a delicious miso soup" data-jp="宍道湖名物の淡水しじみを使った美味しい味噌汁">宍道湖名物の淡水しじみを使った美味しい味噌汁</p>
+            <button class="map-btn" onclick="openMap(35.4675, 133.0629, 'Shijimi Restaurants Lake Shinji')" data-en="📍 Find Restaurants" data-jp="📍 レストランを探す">📍 レストランを探す</button>
+          </div>
+          <div class="food-item">
+            <img src="soba.jpg" alt="Izumo Soba" onclick="openFullscreen(this)">
+            <h3 data-en="Izumo Soba" data-jp="出雲そば">出雲そば</h3>
+            <p data-en="Traditional buckwheat noodles served in unique three-tiered bowls" data-jp="独特の三段重ねの器で提供される伝統的なそば">独特の三段重ねの器で提供される伝統的なそば</p>
+            <button class="map-btn" onclick="openMap(35.4018, 132.6856, 'Izumo Soba Restaurants')" data-en="📍 Find Restaurants" data-jp="📍 レストランを探す">📍 レストランを探す</button>
+          </div>
+          <div class="food-item">
+            <img src="fish.jpg" alt="Nodoguro Fish" onclick="openFullscreen(this)">
+            <h3 data-en="Nodoguro (Blackthroat Seaperch)" data-jp="のどぐろ（アカムツ）">のどぐろ（アカムツ）</h3>
+            <p data-en="Premium local fish known for its rich flavor and tender texture" data-jp="豊かな風味と柔らかな食感で知られる高級地魚">豊かな風味と柔らかな食感で知られる高級地魚</p>
+            <button class="map-btn" onclick="openMap(35.5036, 133.2483, 'Nodoguro Restaurants Shimane')" data-en="📍 Find Restaurants" data-jp="📍 レストランを探す">📍 レストランを探す</button>
+          </div>
+          <div class="food-item">
+            <img src="meat.jpg" alt="Wagyu Beef" onclick="openFullscreen(this)">
+            <h3 data-en="Shimane Wagyu" data-jp="島根和牛">島根和牛</h3>
+            <p data-en="Premium Japanese beef with exceptional marbling and taste" data-jp="格別な霜降りと味わいを持つ高級和牛">格別な霜降りと味わいを持つ高級和牛</p>
+            <button class="map-btn" onclick="openMap(35.4744, 133.0507, 'Shimane Wagyu Restaurants')" data-en="📍 Find Restaurants" data-jp="📍 レストランを探す">📍 レストランを探す</button>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Contact Form with Slide-in Animation -->
+      <section id="contact-form" class="section contact-section">
+        <div class="contact-form-container slide-in-form">
+          <h2 data-en="Plan Your Visit" data-jp="訪問を計画する">訪問を計画する</h2>
+          <form class="contact-form">
+            <div class="form-group">
+              <input type="text" id="name" name="name" required>
+              <label for="name" data-en="Your Name" data-jp="お名前">お名前</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" required>
+              <label for="email" data-en="Email Address" data-jp="メールアドレス">メールアドレス</label>
+            </div>
+            <div class="form-group">
+              <select id="interest" name="interest" required>
+                <option value="" data-en="Select your interest" data-jp="興味のあることを選択">興味のあることを選択</option>
+                <option value="culture" data-en="Cultural Sites" data-jp="文化的名所">文化的名所</option>
+                <option value="nature" data-en="Nature & Hiking" data-jp="自然・ハイキング">自然・ハイキング</option>
+                <option value="food" data-en="Local Cuisine" data-jp="地元料理">地元料理</option>
+                <option value="events" data-en="Festivals & Events" data-jp="祭り・イベント">祭り・イベント</option>
+              </select>
+              <label for="interest" data-en="Main Interest" data-jp="主な興味">主な興味</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" rows="4" required></textarea>
+              <label for="message" data-en="Tell us about your travel plans" data-jp="旅行計画について教えてください">旅行計画について教えてください</label>
+            </div>
+            <button type="submit" class="submit-btn" data-en="Get Travel Recommendations" data-jp="旅行のおすすめを取得">旅行のおすすめを取得</button>
+          </form>
+        </div>
+      </section>
+      <section id="plan">
+        <h2 data-en="Plan Your Trip" data-jp="旅行計画">旅行計画</h2>
+        <p data-en="Travel tips, access info, and suggested itineraries for your Shimane adventure." data-jp="島根の冒険のための旅行のヒント、アクセス情報、おすすめの旅程をご紹介します。">島根の冒険のための旅行のヒント、アクセス情報、おすすめの旅程をご紹介します。</p>
+        
+        <div class="language-toggle">
+          <button id="langBtn" onclick="toggleLanguage()">🌐 English / 英語</button>
+        </div>
+        
+        <div class="tourist-attractions">
+          <h3 data-en="Best Tourist Attractions" data-jp="人気観光地">人気観光地</h3>
+          <div class="attractions-grid">
+            <div class="attraction-card">
+              <img src="matsuecastle.jpg" alt="Matsue Castle" onclick="openFullscreen(this)">
+              <h4 data-en="Matsue Castle" data-jp="松江城">松江城</h4>
+              <p data-en="One of Japan's 12 original castles with stunning lake views" data-jp="日本12天守の一つ、湖の美しい景色が楽しめます">日本12天守の一つ、湖の美しい景色が楽しめます</p>
+              <button class="map-btn" onclick="openMap(35.4744, 133.0507, 'Matsue Castle')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+            </div>
+            <div class="attraction-card">
+              <img src="izumu taisha01.jpg" alt="Izumo Taisha" onclick="openFullscreen(this)">
+              <h4 data-en="Izumo Taisha Shrine" data-jp="出雲大社">出雲大社</h4>
+              <p data-en="Japan's most ancient and important Shinto shrine" data-jp="日本最古で最も重要な神社の一つ">日本最古で最も重要な神社の一つ</p>
+              <button class="map-btn" onclick="openMap(35.4018, 132.6856, 'Izumo Taisha Shrine')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+            </div>
+            <div class="attraction-card">
+              <img src="oki island 02.jpg" alt="Oki Islands" onclick="openFullscreen(this)">
+              <h4 data-en="Oki Islands" data-jp="隠岐諸島">隠岐諸島</h4>
+              <p data-en="UNESCO Global Geopark with unique geology and nature" data-jp="ユネスコ世界ジオパーク、独特の地質と自然">ユネスコ世界ジオパーク、独特の地質と自然</p>
+              <button class="map-btn" onclick="openMap(36.2048, 133.3244, 'Oki Islands')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+            </div>
+            <div class="attraction-card">
+              <img src="ginza silver01.jpg" alt="Iwami Ginzan" onclick="openFullscreen(this)">
+              <h4 data-en="Iwami Ginzan Silver Mine" data-jp="石見銀山">石見銀山</h4>
+              <p data-en="UNESCO World Heritage site with 400 years of mining history" data-jp="400年の採掘歴史を持つユネスコ世界遺産">400年の採掘歴史を持つユネスコ世界遺産</p>
+              <button class="map-btn" onclick="openMap(35.1089, 132.4378, 'Iwami Ginzan Silver Mine')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+            </div>
+            <div class="attraction-card">
+              <img src="adachi.png" alt="Adachi Museum" onclick="openFullscreen(this)">
+              <h4 data-en="Adachi Museum of Art" data-jp="足立美術館">足立美術館</h4>
+              <p data-en="World's most beautiful Japanese garden and art collection" data-jp="世界一美しい日本庭園と美術コレクション">世界一美しい日本庭園と美術コレクション</p>
+              <button class="map-btn" onclick="openMap(35.4297, 133.3203, 'Adachi Museum of Art')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+            </div>
+            <div class="attraction-card">
+              <img src="shinji lake.jpg" alt="Lake Shinji" onclick="openFullscreen(this)">
+              <h4 data-en="Lake Shinji" data-jp="宍道湖">宍道湖</h4>
+              <p data-en="Famous for spectacular sunsets and freshwater clams" data-jp="美しい夕日と淡水シジミで有名">美しい夕日と淡水シジミで有名</p>
+              <button class="map-btn" onclick="openMap(35.4675, 133.0629, 'Lake Shinji')" data-en="📍 View on Map" data-jp="📍 地図で見る">📍 地図で見る</button>
+            </div>
+          </div>
+        </div>
+        
+        <div class="travel-tips">
+          <h3 data-en="Travel Tips" data-jp="旅行のヒント">旅行のヒント</h3>
+          <div class="tips-grid">
+            <div class="tip-card">
+              <h4 data-en="Best Time to Visit" data-jp="ベストシーズン">ベストシーズン</h4>
+              <p data-en="Spring (March-May) for cherry blossoms, Autumn (September-November) for fall colors" data-jp="春（3-5月）は桜、秋（9-11月）は紅葉がおすすめ">春（3-5月）は桜、秋（9-11月）は紅葉がおすすめ</p>
+            </div>
+            <div class="tip-card">
+              <h4 data-en="Transportation" data-jp="交通手段">交通手段</h4>
+              <p data-en="JR Pass covers most areas. Local buses available for remote locations" data-jp="JRパスでほとんどの地域をカバー。遠隔地にはローカルバスを利用">JRパスでほとんどの地域をカバー。遠隔地にはローカルバスを利用</p>
+            </div>
+            <div class="tip-card">
+              <h4 data-en="Accommodation" data-jp="宿泊施設">宿泊施設</h4>
+              <p data-en="Traditional ryokan inns, modern hotels, and guesthouses available" data-jp="伝統的な旅館、モダンなホテル、ゲストハウスが利用可能">伝統的な旅館、モダンなホテル、ゲストハウスが利用可能</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="contact">
+        <h2 data-en="Contact Us" data-jp="お問い合わせ">お問い合わせ</h2>
+        <p data-en="Get in touch with us for more information about visiting Shimane." data-jp="島根観光についての詳細情報は、お気軽にお問い合わせください。">島根観光についての詳細情報は、お気軽にお問い合わせください。</p>
+        <div class="contact-container">
+          <div class="contact-form">
+            <h3 data-en="Send us a message" data-jp="メッセージを送信">メッセージを送信</h3>
+            <form>
+              <div class="form-group">
+                <label for="name" data-en="Name" data-jp="お名前">お名前</label>
+                <input type="text" id="name" name="name" required>
+              </div>
+              <div class="form-group">
+                <label for="email" data-en="Email" data-jp="メールアドレス">メールアドレス</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="form-group">
+                <label for="subject" data-en="Subject" data-jp="件名">件名</label>
+                <input type="text" id="subject" name="subject" required>
+              </div>
+              <div class="form-group">
+                <label for="message" data-en="Message" data-jp="メッセージ">メッセージ</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="submit-btn" data-en="Send Message" data-jp="メッセージを送信">メッセージを送信</button>
+            </form>
+          </div>
+          <div class="contact-info">
+            <h3 data-en="Visit Shimane Tourism Office" data-jp="島根県観光課">島根県観光課</h3>
+            <div class="info-card">
+              <h4 data-en="📍 Address" data-jp="📍 住所">📍 住所</h4>
+              <p data-en="Shimane Prefecture Tourism Division<br>1 Tonomachi, Matsue, Shimane 690-8501, Japan" data-jp="島根県観光課<br>〒690-8501 島根県松江市殿町1番地">島根県観光課<br>〒690-8501 島根県松江市殿町1番地</p>
+            </div>
+            <div class="info-card">
+              <h4 data-en="📞 Phone" data-jp="📞 電話番号">📞 電話番号</h4>
+              <p>+81-852-22-5292</p>
+            </div>
+            <div class="info-card">
+              <h4 data-en="✉️ Email" data-jp="✉️ メール">✉️ メール</h4>
+              <p>tourism@shimane.lg.jp</p>
+            </div>
+            <div class="info-card">
+              <h4 data-en="🕒 Office Hours" data-jp="🕒 営業時間">🕒 営業時間</h4>
+              <p data-en="Monday - Friday: 9:00 AM - 5:00 PM<br>Closed on weekends and holidays" data-jp="月曜日〜金曜日：午前9時〜午後5時<br>土日祝日は休業">月曜日〜金曜日：午前9時〜午後5時<br>土日祝日は休業</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p data-en="2026 Shimane Explorer. Inspired by the official Shimane tourism guide." data-jp="2026 島根エクスプローラー。島根県公式観光ガイドからインスピレーションを得ています。"> 2026 島根エクスプローラー。島根県公式観光ガイドからインスピレーションを得ています。</p>
+      <p class="powered-by">Powered by Tonmoy</p>
+    </footer>
+    
+    <script>
+      // Photo upload functionality
+      const photoInput = document.getElementById('photoInput');
+      const uploadBox = document.getElementById('uploadBox');
+      const userPhotos = document.getElementById('userPhotos');
+      let photoCount = 0;
+      
+      // Handle file input change
+      photoInput.addEventListener('change', function(e) {
+        handleFiles(e.target.files);
+      });
+      
+      // Handle drag and drop
+      uploadBox.addEventListener('dragover', function(e) {
+        e.preventDefault();
+        uploadBox.style.borderColor = '#8f94fb';
+        uploadBox.style.backgroundColor = '#f0f8ff';
+      });
+      
+      uploadBox.addEventListener('dragleave', function(e) {
+        e.preventDefault();
+        uploadBox.style.borderColor = '#4e54c8';
+        uploadBox.style.backgroundColor = '';
+      });
+      
+      uploadBox.addEventListener('drop', function(e) {
+        e.preventDefault();
+        uploadBox.style.borderColor = '#4e54c8';
+        uploadBox.style.backgroundColor = '';
+        handleFiles(e.dataTransfer.files);
+      });
+      
+      function handleFiles(files) {
+        for (let file of files) {
+          if (file.type.startsWith('image/')) {
+            const reader = new FileReader();
+            reader.onload = function(e) {
+              createPhotoElement(e.target.result, file.name);
+            };
+            reader.readAsDataURL(file);
+          }
+        }
+      }
+      
+      function createPhotoElement(src, filename) {
+        photoCount++;
+        const photoDiv = document.createElement('div');
+        photoDiv.className = 'user-photo';
+        photoDiv.innerHTML = `
+          <img src="${src}" alt="User uploaded photo">
+          <div class="photo-overlay">
+            <p>${filename}</p>
+            <small>Uploaded by you</small>
+          </div>
+          <button class="delete-btn" onclick="deletePhoto(this)" title="Delete photo">×</button>
+        `;
+        
+        // Add animation
+        photoDiv.style.opacity = '0';
+        photoDiv.style.transform = 'scale(0.8)';
+        userPhotos.appendChild(photoDiv);
+        
+        // Animate in
+        setTimeout(() => {
+          photoDiv.style.transition = 'all 0.5s ease';
+          photoDiv.style.opacity = '1';
+          photoDiv.style.transform = 'scale(1)';
+        }, 100);
+      }
+      
+      function deletePhoto(button) {
+        const photoDiv = button.parentElement;
+        photoDiv.style.transition = 'all 0.3s ease';
+        photoDiv.style.opacity = '0';
+        photoDiv.style.transform = 'scale(0.8)';
+        setTimeout(() => {
+          photoDiv.remove();
+        }, 300);
+      }
+      
+      // Contact form submission
+      document.querySelector('form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Get form data
+        const formData = new FormData(this);
+        const name = formData.get('name');
+        const email = formData.get('email');
+        const subject = formData.get('subject');
+        const message = formData.get('message');
+        
+        // Simple validation
+        if (!name || !email || !subject || !message) {
+          const alertMsg = currentLanguage === 'jp' ? 'すべての項目を入力してください！' : 'Please fill in all fields!';
+          alert(alertMsg);
+          return;
+        }
+        
+        // Simulate form submission
+        const submitBtn = document.querySelector('.submit-btn');
+        const originalText = submitBtn.textContent;
+        const sendingText = currentLanguage === 'jp' ? '送信中...' : 'Sending...';
+        submitBtn.textContent = sendingText;
+        submitBtn.disabled = true;
+        
+        setTimeout(() => {
+          const successMsg = currentLanguage === 'jp' ? 'メッセージをありがとうございます！すぐにご連絡いたします。' : 'Thank you for your message! We will get back to you soon.';
+          alert(successMsg);
+          this.reset();
+          submitBtn.textContent = originalText;
+          submitBtn.disabled = false;
+        }, 2000);
+      });
+      
+      // Smooth scrolling for navigation links
+       document.querySelectorAll('nav a').forEach(link => {
+         link.addEventListener('click', function(e) {
+           e.preventDefault();
+           const targetId = this.getAttribute('href').substring(1);
+           const targetElement = document.getElementById(targetId);
+           if (targetElement) {
+             targetElement.scrollIntoView({
+               behavior: 'smooth',
+               block: 'start'
+             });
+           }
+         });
+       });
+       
+       // Language translation functionality
+       let currentLanguage = 'jp';
+       
+       function toggleLanguage() {
+         currentLanguage = currentLanguage === 'en' ? 'jp' : 'en';
+         
+         // Update all elements with data attributes
+         const elementsToTranslate = document.querySelectorAll('[data-en][data-jp]');
+         
+         elementsToTranslate.forEach(element => {
+           if (currentLanguage === 'jp') {
+             element.textContent = element.getAttribute('data-jp');
+           } else {
+             element.textContent = element.getAttribute('data-en');
+           }
+         });
+         
+         // Update button text
+         const langBtn = document.getElementById('langBtn');
+         if (currentLanguage === 'jp') {
+           langBtn.innerHTML = '🌐 English / 英語';
+         } else {
+           langBtn.innerHTML = '🌐 日本語 / English';
+         }
+         
+         // Add visual feedback
+         langBtn.style.transform = 'scale(0.95)';
+         setTimeout(() => {
+           langBtn.style.transform = 'scale(1)';
+         }, 150);
+       }
+       
+       // Google Maps integration
+       function openMap(lat, lng, placeName) {
+         const googleMapsUrl = `https://www.google.com/maps/search/?api=1&query=${lat},${lng}&query_place_id=${encodeURIComponent(placeName)}`;
+         window.open(googleMapsUrl, '_blank');
+       }
+       
+       // Fullscreen image functionality
+       function openFullscreen(img) {
+         const modal = document.getElementById('fullscreenModal');
+         const fullscreenImg = document.getElementById('fullscreenImage');
+         
+         fullscreenImg.src = img.src;
+         fullscreenImg.alt = img.alt;
+         modal.style.display = 'flex';
+         document.body.style.overflow = 'hidden';
+       }
+       
+       function closeFullscreen() {
+         const modal = document.getElementById('fullscreenModal');
+         modal.style.display = 'none';
+         document.body.style.overflow = 'auto';
+       }
+       
+       // Close modal with Escape key
+       document.addEventListener('keydown', function(event) {
+         if (event.key === 'Escape') {
+           closeFullscreen();
+         }
+       });
+       
+       // Dark/Light Mode Toggle
+       function toggleTheme() {
+         const body = document.body;
+         const isDark = body.classList.toggle('dark-mode');
+         localStorage.setItem('darkMode', isDark);
+         
+         // Update theme toggle button
+         const themeToggle = document.getElementById('themeToggle');
+         themeToggle.textContent = isDark ? '☀️' : '🌗';
+       }
+       
+       // Load saved theme preference
+       document.addEventListener('DOMContentLoaded', function() {
+         const savedTheme = localStorage.getItem('darkMode');
+         if (savedTheme === 'true') {
+           document.body.classList.add('dark-mode');
+           document.getElementById('themeToggle').textContent = '☀️';
+         }
+         
+         // Initialize scroll animations
+         initScrollAnimations();
+       });
+       
+       // Scroll Animations
+       function initScrollAnimations() {
+         const observerOptions = {
+           threshold: 0.1,
+           rootMargin: '0px 0px -50px 0px'
+         };
+         
+         const observer = new IntersectionObserver(function(entries) {
+           entries.forEach(entry => {
+             if (entry.isIntersecting) {
+               entry.target.classList.add('animate-in');
+             }
+           });
+         }, observerOptions);
+         
+         // Observe form and other elements
+         const slideInElements = document.querySelectorAll('.slide-in-form, .section');
+         slideInElements.forEach(el => observer.observe(el));
+       }
+       
+       // Parallax Effect and Header Hide/Show
+       let lastScrollTop = 0;
+       const header = document.querySelector('header');
+       
+       window.addEventListener('scroll', function() {
+         const scrolled = window.pageYOffset;
+         
+         // Parallax Effect
+         const parallaxBg = document.querySelector('.parallax-bg');
+         const speed = 0.5;
+         
+         if (parallaxBg) {
+           parallaxBg.style.transform = `translateY(${scrolled * speed}px)`;
+         }
+         
+         // Header Hide/Show on Scroll
+         if (scrolled > lastScrollTop && scrolled > 100) {
+           // Scrolling down - hide header
+           header.style.transform = 'translateY(-100%)';
+           header.style.opacity = '0';
+         } else {
+           // Scrolling up - show header
+           header.style.transform = 'translateY(0)';
+           header.style.opacity = '1';
+         }
+         
+         lastScrollTop = scrolled <= 0 ? 0 : scrolled; // For Mobile or negative scrolling
+       });
+       
+
+       
+       // Contact Form Submission
+       document.querySelector('.contact-form').addEventListener('submit', function(e) {
+         e.preventDefault();
+         
+         // Get form data
+         const formData = new FormData(this);
+         const data = Object.fromEntries(formData);
+         
+         // Show success message
+         const submitBtn = this.querySelector('.submit-btn');
+         const originalText = submitBtn.textContent;
+         submitBtn.textContent = submitBtn.getAttribute('data-en') === originalText ? 'Thank you! We\'ll be in touch.' : 'ありがとうございます！ご連絡いたします。';
+         submitBtn.style.background = '#4CAF50';
+         
+         // Reset form after 3 seconds
+         setTimeout(() => {
+           this.reset();
+           submitBtn.textContent = originalText;
+           submitBtn.style.background = '';
+         }, 3000);
+       });
+    </script>
+    
+    <!-- Fullscreen Modal -->
+    <div id="fullscreenModal" class="fullscreen-modal" onclick="closeFullscreen()">
+        <span class="close-btn" onclick="closeFullscreen()">&times;</span>
+        <img id="fullscreenImage" class="fullscreen-image" src="" alt="">
+    </div>
+  </body>
+</html>
